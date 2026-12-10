@@ -16,10 +16,10 @@
         <a href="../support/">Support</a>
       </nav>
       <h1>Privacy policy</h1>
-      <p class="meta">Effective September 4, 2026</p>
+      <p class="meta">Effective December 10, 2026</p>
       <p class="lede">
-        WouldYouIQ works without an account. Tasks, budget entries, ranking choices, and progress stay
-        on your device unless you choose cloud sync or use AI syllabus import.
+        WouldYouIQ is a 100% on-device iPhone app. It requires no account, collects no personal data,
+        and never transmits your tasks, rankings, or budget entries off your device.
       </p>
 
       <h2>Who operates the app</h2>
@@ -30,111 +30,32 @@
 
       <h2>Data kept on your device</h2>
       <p>
-        The app stores your name, tasks, task details, ranking choices, budget amounts, progress,
-        onboarding state, and AI-consent choice on your device. This information is not sent to us when
-        you use the app without signing in or starting an AI import.
+        Your display name, tasks, subtasks, projects, ELO rankings, budget entries, monthly income,
+        and progress are stored locally inside the WouldYouIQ app sandbox on your iPhone.
       </p>
 
-      <h2>Optional account and cloud sync</h2>
+      <h2>No accounts, tracking, or third-party servers</h2>
       <p>
-        If you sign in with Apple or Google, Supabase provides authentication and cloud storage. We store
-        your account identifier, name, email address or Apple private relay address, optional profile
-        image URL, and a synced copy of your app data. Synced app data includes tasks, free-form task
-        details, ranking and progress state, monthly income, and budget entries. We use it only to sign
-        you in, restore your data, and sync the app across your devices. We do not sell it or use it for
-        advertising or tracking.
+        WouldYouIQ does not include user registration, cloud sync, analytics SDKs, advertising SDKs,
+        third-party AI services, or cross-app tracking. Nothing you enter leaves your device unless you
+        explicitly choose &ldquo;Export Data (JSON)&rdquo; in Settings using the iOS Share sheet.
       </p>
-      <p>
-        Supabase records authentication and service logs for security and reliability. These logs may
-        include an account identifier, IP address, user agent, event type, and time. Supabase retains logs
-        according to its service plan and policies.
-      </p>
-
-      <h2>Optional AI syllabus import</h2>
-      <p>
-        In Tasks &gt; Context, choosing "Store syllabus" uploads the PDF, photo, or pasted text to
-        private Supabase Storage. The app stores the source's filename, course association, and any
-        extracted homework and exact due dates with your account. Native apps also keep a local copy.
-        Uploading a source does not send it to an AI provider. You can open or delete each stored syllabus.
-      </p>
-      <p>
-        Syllabus import requires an account and a separate consent step. If you agree and start an import,
-        the PDF, photo, or text you selected is sent through a Supabase Edge Function to OpenRouter and a
-        routed Anthropic model endpoint. The content is used only to extract assignments for your review.
-      </p>
-      <p>
-        Each request requires OpenRouter to use a zero-data-retention endpoint. OpenRouter and the routed
-        model provider process the selected content only to answer the request and do not use that content
-        for model training. OpenRouter retains request metadata such as model, token counts, latency, and
-        cost, but not the syllabus content. WouldYouIQ stores a linked daily usage count in Supabase to
-        enforce the import limit. The count is deleted with your account.
-      </p>
-      <p>
-        AI output can be wrong. Extracted assignments are saved with their source for review; they are
-        not automatically converted into tasks. You can
-        decline AI consent and continue using every non-AI part of the app.
-      </p>
-
-      <h2>Photos and files</h2>
-      <p>
-        The app opens Apple's system pickers when you choose a syllabus PDF or photo. It receives only the
-        item you select. It does not scan your photo library or upload other files. A selected item is sent
-        to your private storage when you choose "Store syllabus." It is sent to an AI provider only
-        when you request a scan and grant separate AI consent.
-      </p>
-
-      <h2>Service providers</h2>
-      <ul>
-        <li>
-          <a href="https://supabase.com/privacy" rel="noreferrer">Supabase</a> provides authentication,
-          cloud sync, database hosting, and server functions.
-        </li>
-        <li>
-          <a href="https://openrouter.ai/privacy" rel="noreferrer">OpenRouter</a> routes the optional AI
-          request and stores non-content request metadata.
-        </li>
-        <li>Anthropic supplies the model used for optional syllabus extraction through OpenRouter.</li>
-        <li>Apple or Google processes sign-in information when you choose that provider.</li>
-      </ul>
 
       <h2>Retention and deletion</h2>
       <p>
-        Local app data remains until you reset the app, delete the app, or clear its storage. Synced app
-        data remains while your account exists. In the app, open Settings and choose "Delete Account &amp;
-        Data" to delete the account and stored syllabus files, synced profile, app snapshot, legacy task and budget rows, and AI
-        usage counts. The app also resets its local data and signs out.
-      </p>
-      <p>
-        Service providers may retain limited security, fraud-prevention, billing, and operational records
-        under their policies after account deletion. If you used Sign in with Apple, the app asks you to
-        confirm with Apple during deletion and revokes the corresponding Apple authorization before
-        deleting the account.
-      </p>
-
-      <h2>Your choices</h2>
-      <p>
-        You can use the core app without an account, sign out to stop sync, revoke AI consent in Settings,
-        reset local app data, or delete your account in the app. See the
-        <a href="../privacy-choices/">privacy choices page</a> for exact steps.
-      </p>
-
-      <h2>Security</h2>
-      <p>
-        Network requests use HTTPS. Native authentication sessions are encrypted before storage, with the
-        encryption key held in the iOS secure credential store. Supabase Row Level Security restricts
-        signed-in users to their own app records. No method of storage or transmission is risk-free.
+        Your local data remains on your iPhone until you delete items, choose &ldquo;Delete All Local
+        Data&rdquo; in Settings, or uninstall the app.
       </p>
 
       <h2>Children</h2>
       <p>
-        WouldYouIQ is a general productivity app and is not directed to children under 13. Do not submit
-        another person's personal information through syllabus import without permission.
+        WouldYouIQ is a general productivity app and is not directed to children under 13. We do not
+        knowingly collect personal information from anyone, including children.
       </p>
 
       <h2>Changes to this policy</h2>
       <p>
-        Material changes will be posted here with a new effective date. If a change affects AI consent,
-        the app will ask for consent again before sending content.
+        Any material changes to this policy will be posted on this page with an updated effective date.
       </p>
 
       <footer>
