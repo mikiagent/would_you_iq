@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "generatedBy": "reposhelf",
+  "shelvedAt": "2026-12-16T05:42:46.257Z",
+  "hostname": "Milans-MacBook-Pro.local",
+  "projectName": "would_you_iq",
+  "githubRepo": "mikiagent/would_you_iq",
+  "isWorktree": false,
+  "originalBranch": "main",
+  "baseSha": "21adad2377cfb78e351a9203c23eb91d78371815",
+  "dehydratedRef": "refs/heads/dehydrated/main/would_you_iq-2026-12-16T05-42-46-203Z",
+  "note": null,
+  "workingTree": {
+    "staged": [],
+    "modified": [],
+    "deleted": [],
+    "untracked": [
+      "release-evidence/01-tasks.jpg",
+      "release-evidence/02-would-you.jpg",
+      "release-evidence/03-for-you.jpg",
+      "release-evidence/04-budget.jpg",
+      "release-evidence/05-settings.jpg",
+      "release-evidence/cold-launch.jpg",
+      "release-evidence/cold-launch.png",
+      "wouldyouiq/assets/images/icon-wouldyouiq-v2.png",
+      "wouldyouiq/assets/images/icon-wouldyouiq-v3-original.png",
+      "wouldyouiq/assets/images/icon-wouldyouiq-v3.png",
+      "wouldyouiq/assets/images/icon-wouldyouiq-v4-original.png",
+      "wouldyouiq/assets/images/icon-wouldyouiq-v4.png",
+      "wouldyouiq/assets/images/icon-wouldyouiq-v5-original.png"
+    ],
+    "diffStat": ""
+  },
+  "recentCommits": [
+    {
+      "sha": "21adad2",
+      "date": "2026-12-10",
+      "subject": "Update legal and support pages for on-device SwiftUI 1.0"
+    },
+    {
+      "sha": "329799f",
+      "date": "2026-09-07",
+      "subject": "Confirm App Store Connect build validation"
+    },
+    {
+      "sha": "f67026d",
+      "date": "2026-09-07",
+      "subject": "Record TestFlight upload and account deletion deployment"
+    },
+    {
+      "sha": "c403c77",
+      "date": "2026-09-06",
+      "subject": "Record verified iOS build 7"
+    },
+    {
+      "sha": "7dec2bd",
+      "date": "2026-09-06",
+      "subject": "Prepare App Store compliance and release evidence"
+    }
+  ],
+  "vaultedSecrets": [
+    "wouldyouiq/.env"
+  ],
+  "strippedArtifacts": [
+    "wouldyouiq/ios/Pods",
+    "wouldyouiq/dist",
+    "wouldyouiq/ios/build"
+  ],
+  "installCommand": null
+}
