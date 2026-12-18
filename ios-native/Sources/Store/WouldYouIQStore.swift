@@ -116,9 +116,13 @@ final class WouldYouIQStore {
         selectedTab = .arena
         ensureValidArenaState()
         save()
+        Analytics.capture(.onboardingCompleted, ["mode": "custom", "task_count": tasks.count])
     }
 
     func loadSampleData() {
+        if !snapshot.onboardingCompleted {
+            Analytics.capture(.onboardingCompleted, ["mode": "sample"])
+        }
         let existingHaptics = snapshot.hapticsEnabled
         snapshot = SampleData.populatedSnapshot()
         snapshot.hapticsEnabled = existingHaptics
@@ -147,6 +151,7 @@ final class WouldYouIQStore {
         if !persistenceDisabled {
             try? FileManager.default.removeItem(at: fileURL)
         }
+        Analytics.reset()
     }
 
     // MARK: - Arena Actions
@@ -191,6 +196,7 @@ final class WouldYouIQStore {
             arenaDefenderId = winnerId
             arenaRotationIndex += 1
             arenaProgress += 1
+            Analytics.capture(.comparisonMade, ["mode": arenaMode.rawValue, "round": arenaProgress])
 
             if arenaProgress == EloEngine.dailyTargetRounds {
                 let today = EloEngine.dayKey()
@@ -200,6 +206,7 @@ final class WouldYouIQStore {
                 }
                 snapshot.user.xp += EloEngine.dailyCompletionXP
                 showDailyCompletion = true
+                Analytics.capture(.dailyCalibrationCompleted, ["streak": snapshot.user.streak])
             } else {
                 showToast("+\(EloEngine.comparisonXP) XP")
             }
@@ -284,6 +291,7 @@ final class WouldYouIQStore {
             snapshot.user.xp += EloEngine.taskDoneXP
             snapshot.user.tasksCompleted += 1
             showToast("Task Complete · +\(EloEngine.taskDoneXP) XP")
+            Analytics.capture(.taskCompleted)
         }
         ensureValidArenaState()
         save()
@@ -310,6 +318,7 @@ final class WouldYouIQStore {
             var newTask = task
             newTask.order = (snapshot.tasks.map(\.order).max() ?? -1) + 1
             snapshot.tasks.append(newTask)
+            Analytics.capture(.taskCreated, ["source": "editor"])
         }
         ensureValidArenaState()
         save()
@@ -331,6 +340,7 @@ final class WouldYouIQStore {
             order: (snapshot.tasks.map(\.order).max() ?? -1) + 1
         )
         snapshot.tasks.append(task)
+        Analytics.capture(.taskCreated, ["source": "quick_add"])
         ensureValidArenaState()
         save()
     }

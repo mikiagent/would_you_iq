@@ -16,8 +16,10 @@
 		49356F85BF49D133E96ED762 /* TasksTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0FF6098311CF5A992716A80 /* TasksTabView.swift */; };
 		513C29CD04C459108AB9C7EF /* WouldYouIQApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49F872FB72D8154799B2F24E /* WouldYouIQApp.swift */; };
 		54FD6A96089912A7CC04FDD6 /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E04E5F33D4742D59148C14 /* OnboardingFlowView.swift */; };
+		56E5E00E85ED21EA7B1AE7F2 /* Analytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 450E970FBFD91EF9A2B2BBE2 /* Analytics.swift */; };
 		627B83324D2AC7D03881AFD4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3E4FDE5F4EC643A4B4C677CE /* PrivacyInfo.xcprivacy */; };
 		9B4256C27506C9B3C1675F6C /* WouldYouIQTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28B845E247AF3C7CC4F1475F /* WouldYouIQTests.swift */; };
+		B1A3051E1884F0987715576C /* PostHog in Frameworks */ = {isa = PBXBuildFile; productRef = C365DEF20964B34D997020FF /* PostHog */; };
 		B2BD880B22663981D751CE68 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A284626C2CEEC85BA98214B8 /* AppTheme.swift */; };
 		B33E53FB522280CBC9753DE2 /* BudgetTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7355EE39431949C3C34B4D1E /* BudgetTabView.swift */; };
 		B4200ABF23C93E3C6BAFF855 /* ProjectEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75789286FF4DA8FFFFB403A1 /* ProjectEditorSheet.swift */; };
@@ -53,10 +55,12 @@
 		07E04E5F33D4742D59148C14 /* OnboardingFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
 		1114CCAFE9D65D54EEF4ACD1 /* SettingsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsTabView.swift; sourceTree = "<group>"; };
 		15304137EDD3D15045B7ABA7 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		288960168D54F38087C2DDB3 /* PostHog.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = PostHog.xcconfig; sourceTree = "<group>"; };
 		28B845E247AF3C7CC4F1475F /* WouldYouIQTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouIQTests.swift; sourceTree = "<group>"; };
 		2BAE15259F54153DA3FE9EF1 /* WouldYouIQStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouIQStore.swift; sourceTree = "<group>"; };
 		3C1A1E09783776C1383D297F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		3E4FDE5F4EC643A4B4C677CE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		450E970FBFD91EF9A2B2BBE2 /* Analytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Analytics.swift; sourceTree = "<group>"; };
 		48B0591B07FB618977D9A522 /* EloEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EloEngine.swift; sourceTree = "<group>"; };
 		49F872FB72D8154799B2F24E /* WouldYouIQApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouIQApp.swift; sourceTree = "<group>"; };
 		7355EE39431949C3C34B4D1E /* BudgetTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetTabView.swift; sourceTree = "<group>"; };
@@ -76,7 +80,26 @@
 		E0FF6098311CF5A992716A80 /* TasksTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksTabView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFrameworksBuildPhase section */
+		9855BF164ABB61CD3453324F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1A3051E1884F0987715576C /* PostHog in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
 /* Begin PBXGroup section */
+		0C75169DBA375349720B3A46 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				288960168D54F38087C2DDB3 /* PostHog.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
 		1D910246D62B0CB6F7DBD9B0 /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -141,6 +164,14 @@
 			path = UITests;
 			sourceTree = "<group>";
 		};
+		6E97733A12E8257087A8C566 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				450E970FBFD91EF9A2B2BBE2 /* Analytics.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
 		91F3081BB21C7F1870F77E8E /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -153,6 +184,7 @@
 			isa = PBXGroup;
 			children = (
 				49F872FB72D8154799B2F24E /* WouldYouIQApp.swift */,
+				6E97733A12E8257087A8C566 /* Analytics */,
 				236548EFD9988B87C4C7A886 /* Domain */,
 				91F3081BB21C7F1870F77E8E /* Models */,
 				F381B5F4E48DD8E42EB210E7 /* Store */,
@@ -204,6 +236,7 @@
 			isa = PBXGroup;
 			children = (
 				C0C7A36D0723997B5D6AA073 /* Assets.xcassets */,
+				0C75169DBA375349720B3A46 /* Config */,
 				E58BC649486948DE17A6AD47 /* Resources */,
 				A5CB68E25F4FB758E1F8E083 /* Sources */,
 				4CB70D8CC4B336AD7C22BE0A /* Tests */,
@@ -263,6 +296,7 @@
 			buildPhases = (
 				28B272EA33FDDB8DA412DB49 /* Sources */,
 				C239143524022A341002F831 /* Resources */,
+				9855BF164ABB61CD3453324F /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -270,6 +304,7 @@
 			);
 			name = WouldYouIQ;
 			packageProductDependencies = (
+				C365DEF20964B34D997020FF /* PostHog */,
 			);
 			productName = WouldYouIQ;
 			productReference = A02A6055D963155F3A119748 /* WouldYouIQ.app */;
@@ -326,6 +361,9 @@
 			);
 			mainGroup = DA5EC631B16C61DB76EB340A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				50AE3291594EF0033F19C345 /* XCRemoteSwiftPackageReference "posthog-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1D910246D62B0CB6F7DBD9B0 /* Products */;
 			projectDirPath = "";
@@ -355,6 +393,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				56E5E00E85ED21EA7B1AE7F2 /* Analytics.swift in Sources */,
 				B2BD880B22663981D751CE68 /* AppTheme.swift in Sources */,
 				B33E53FB522280CBC9753DE2 /* BudgetTabView.swift in Sources */,
 				D762C22A21EEFE124D6A55D2 /* EloEngine.swift in Sources */,
@@ -410,6 +449,7 @@
 /* Begin XCBuildConfiguration section */
 		19D99B040FD2EE0BC178BBD6 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 288960168D54F38087C2DDB3 /* PostHog.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
@@ -443,7 +483,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 9;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = U6SV8Z7K4S;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -457,7 +497,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -560,6 +600,7 @@
 		};
 		BA5E23E1FF8C9CEEE1ACFCA7 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 288960168D54F38087C2DDB3 /* PostHog.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
@@ -593,7 +634,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 9;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = U6SV8Z7K4S;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -613,7 +654,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -685,6 +726,25 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		50AE3291594EF0033F19C345 /* XCRemoteSwiftPackageReference "posthog-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/PostHog/posthog-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C365DEF20964B34D997020FF /* PostHog */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 50AE3291594EF0033F19C345 /* XCRemoteSwiftPackageReference "posthog-ios" */;
+			productName = PostHog;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 89EAD199F12DA9207E19A6A2 /* Project object */;
 }

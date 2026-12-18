@@ -104,4 +104,12 @@ struct WouldYouIQTests {
         #expect(decoded.tasks.count == store.snapshot.tasks.count)
         #expect(decoded.user.xp == store.snapshot.user.xp)
     }
+
+    @Test("Analytics stays off without a PostHog key")
+    func analyticsKeyParsing() {
+        #expect(Analytics.configuredKey(in: nil) == nil)
+        #expect(Analytics.configuredKey(in: ["POSTHOG_API_KEY": "  "]) == nil)
+        #expect(Analytics.configuredKey(in: ["POSTHOG_API_KEY": "$(POSTHOG_API_KEY)"]) == nil)
+        #expect(Analytics.configuredKey(in: ["POSTHOG_API_KEY": " phc_test "]) == "phc_test")
+    }
 }

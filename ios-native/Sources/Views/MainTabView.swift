@@ -55,5 +55,12 @@ struct MainTabView: View {
             }
         }
         .animation(.spring(response: 0.3, dampingFraction: 0.9), value: store.toastMessage)
+        .onAppear { trackTab(store.selectedTab) }
+        .onChange(of: store.selectedTab) { _, tab in trackTab(tab) }
+    }
+
+    private func trackTab(_ tab: MainTab) {
+        Analytics.screen(tab.rawValue)
+        if tab == .forYou { Analytics.capture(.forYouViewed) }
     }
 }

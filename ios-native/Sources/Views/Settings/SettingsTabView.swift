@@ -5,6 +5,7 @@ struct SettingsTabView: View {
 
     @State private var nameDraft: String = ""
     @State private var confirmReset: Bool = false
+    @State private var analyticsOptedOut: Bool = Analytics.isOptedOut
 
     private var appVersionLabel: String {
         let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.0"
@@ -50,9 +51,17 @@ struct SettingsTabView: View {
                         get: { store.snapshot.hapticsEnabled },
                         set: { store.setHapticsEnabled($0) }
                     ))
+                    Toggle("Share Anonymous Usage Data", isOn: Binding(
+                        get: { !analyticsOptedOut },
+                        set: {
+                            analyticsOptedOut = !$0
+                            Analytics.isOptedOut = !$0
+                        }
+                    ))
+                    .accessibilityIdentifier("settings_usage_data")
                 }
 
-                Section("Your Data (100% On-Device)") {
+                Section("Your Data (Stored On-Device)") {
                     ShareLink(
                         "Export Data (JSON)",
                         item: String(data: store.exportJSONData(), encoding: .utf8) ?? "{}"
@@ -93,7 +102,7 @@ struct SettingsTabView: View {
                     Text("Privacy & Support")
                 } footer: {
                     VStack(alignment: .leading, spacing: 6) {
-                        Text("WouldYouIQ stores all tasks, rankings, and budget entries locally on your iPhone. No account, tracking, or external servers are used.")
+                        Text("WouldYouIQ stores all tasks, rankings, and budget entries locally on your iPhone. No account is needed. Anonymous usage data (which screens and features are used, never what you type) helps improve the app; turn it off above.")
                         Text(appVersionLabel)
                     }
                     .padding(.top, 6)

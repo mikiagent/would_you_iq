@@ -149,6 +149,7 @@ struct ForYouTabView: View {
                 Button {
                     HapticEngine.impact(.medium, enabled: store.snapshot.hapticsEnabled)
                     runnerTask = task
+                    Analytics.capture(.focusStarted)
                 } label: {
                     Label("Start Focus", systemImage: "play.fill")
                         .font(.headline)

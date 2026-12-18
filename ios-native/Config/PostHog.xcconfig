@@ -1,0 +1,7 @@
+// PostHog project settings. Leave the key empty and analytics does nothing.
+// Put the real key in Config/PostHog.local.xcconfig (gitignored), or pass
+// POSTHOG_API_KEY=phc_... to xcodebuild.
+POSTHOG_API_KEY =
+// "$()" keeps xcconfig from reading "//" as a comment.
+POSTHOG_HOST = https:/$()/us.i.posthog.com
+#include? "PostHog.local.xcconfig"

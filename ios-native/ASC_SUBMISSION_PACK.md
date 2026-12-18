@@ -85,3 +85,42 @@ All 6 screenshots uploaded and `COMPLETE` on App Store Connect:
 4. **Confirm Free Pricing & Storefronts** in App Store Connect Pricing and Availability.
 5. **Enter App Review Contact Phone Number & Review Notes** (from Section 4 above) in App Store Connect.
 6. **Confirm Export Compliance (`ITSAppUsesNonExemptEncryption = false`)** on Build 8 if prompted.
+
+## 6. Version 1.1.0 (Build 9) — PostHog analytics update (DRAFT, not submitted)
+
+Version 1.1 adds anonymous product analytics (PostHog). Sections 1 to 5 above describe the
+shipped 1.0 build and are now out of date wherever they say "100% on-device", "no tracking",
+"Data Not Collected", or "External Services & SDKs: None".
+
+### Description (replace the last paragraph only)
+```text
+Your tasks, rankings, and budget stay on your iPhone—no account, no cloud sync, and no ads. WouldYouIQ collects anonymous usage data (which features are used, never what you type) to improve the app; you can turn it off in Settings. Export a JSON backup or delete all local data anytime.
+```
+
+### What's New in 1.1
+```text
+• Anonymous usage analytics to help us improve WouldYouIQ. Nothing you type is ever sent, and you can switch it off in Settings → Preferences.
+```
+
+### App Privacy answers (App Store Connect → App Privacy)
+- **Do you or your third-party partners collect data from this app?** Yes
+- **Data type:** Usage Data → **Product Interaction** (only this type)
+- **Purpose:** Analytics
+- **Linked to the user's identity?** No
+- **Used for tracking?** No
+- Matches `Resources/PrivacyInfo.xcprivacy` (`NSPrivacyCollectedDataTypeProductInteraction`, not linked, not tracking, purpose Analytics; `NSPrivacyTracking = false`).
+- Open point for the owner: PostHog also receives a random per-install ID and device model/OS version. Apple's "Device ID" type means a device-level identifier such as IDFA/IDFV, which the app does not send, so it is not declared here. Declare "Identifiers → Device ID (not linked, Analytics)" as well if you prefer the conservative reading.
+
+### App Review Notes (replace item 3)
+```text
+3. External Services & SDKs:
+   PostHog (posthog-ios) for anonymous product analytics: app lifecycle, screen views, and feature-use events with counts only. No user-entered text, no account, no advertising identifier, no cross-app tracking, no session recording. Users can opt out in Settings → Preferences → Share Anonymous Usage Data. All tasks, rankings, and budget data remain in the app sandbox. No ads, AI APIs, or In-App Purchases.
+```
+Also change "100% on-device" in item 1 to "on-device".
+
+### Owner steps for 1.1
+1. Create a PostHog project (US cloud) and copy its project API key.
+2. Put it in `ios-native/Config/PostHog.local.xcconfig` as `POSTHOG_API_KEY = phc_...` (gitignored), or pass `POSTHOG_API_KEY=phc_...` to `xcodebuild archive`. With no key the app sends nothing.
+3. In PostHog → Project settings, turn on "Discard client IP data".
+4. Merge the PR so GitHub Pages serves the updated privacy policy before submitting.
+5. Archive build 9, update the description, App Privacy answers and review notes above, then submit.

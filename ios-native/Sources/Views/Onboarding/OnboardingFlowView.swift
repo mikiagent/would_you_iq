@@ -45,6 +45,13 @@ struct OnboardingFlowView: View {
             }
         }
         .preferredColorScheme(.dark)
+        .onAppear {
+            Analytics.capture(.onboardingStarted)
+            Analytics.screen("onboarding_step_1")
+        }
+        .onChange(of: step) { _, newStep in
+            Analytics.screen("onboarding_step_\(newStep.rawValue + 1)")
+        }
     }
 
     private var progressHeader: some View {
@@ -77,7 +84,7 @@ struct OnboardingFlowView: View {
                     .foregroundStyle(AppTheme.textPrimary)
                     .fixedSize(horizontal: false, vertical: true)
 
-                Text("Make quick two-choice decisions. WouldYouIQ learns your true priorities with a personal ELO ranking—100% private on your iPhone.")
+                Text("Make quick two-choice decisions. WouldYouIQ learns your true priorities with a personal ELO ranking. Your tasks stay on your iPhone.")
                     .font(.body)
                     .foregroundStyle(AppTheme.textSecondary)
                     .fixedSize(horizontal: false, vertical: true)

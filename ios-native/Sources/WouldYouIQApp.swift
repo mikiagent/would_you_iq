@@ -4,6 +4,10 @@ import SwiftUI
 struct WouldYouIQApp: App {
     @State private var store = WouldYouIQStore()
 
+    init() {
+        Analytics.start()
+    }
+
     var body: some Scene {
         WindowGroup {
             Group {
