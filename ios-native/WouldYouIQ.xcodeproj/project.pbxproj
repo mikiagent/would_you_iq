@@ -1,0 +1,690 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07868FC373CDF78ABA1219E5 /* ExpenseEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 964BD790EDEC80E422FE364E /* ExpenseEditorSheet.swift */; };
+		08724884286C098375A6E0A6 /* TaskEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4AE5F18025736D28A1F47D6 /* TaskEditorSheet.swift */; };
+		08F8897348E25398F7A453BA /* WouldYouIQUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A794458B69D68DEFBFFD7520 /* WouldYouIQUITests.swift */; };
+		1530D0F837D359E6C79EB9A1 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15304137EDD3D15045B7ABA7 /* MainTabView.swift */; };
+		2B71F8A1D94497A194A60481 /* WouldYouArenaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F70C9A448E91983E8FF3B4 /* WouldYouArenaView.swift */; };
+		2E4AE7253836F24809E11363 /* SettingsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1114CCAFE9D65D54EEF4ACD1 /* SettingsTabView.swift */; };
+		49356F85BF49D133E96ED762 /* TasksTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0FF6098311CF5A992716A80 /* TasksTabView.swift */; };
+		513C29CD04C459108AB9C7EF /* WouldYouIQApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49F872FB72D8154799B2F24E /* WouldYouIQApp.swift */; };
+		54FD6A96089912A7CC04FDD6 /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E04E5F33D4742D59148C14 /* OnboardingFlowView.swift */; };
+		627B83324D2AC7D03881AFD4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3E4FDE5F4EC643A4B4C677CE /* PrivacyInfo.xcprivacy */; };
+		9B4256C27506C9B3C1675F6C /* WouldYouIQTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28B845E247AF3C7CC4F1475F /* WouldYouIQTests.swift */; };
+		B2BD880B22663981D751CE68 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A284626C2CEEC85BA98214B8 /* AppTheme.swift */; };
+		B33E53FB522280CBC9753DE2 /* BudgetTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7355EE39431949C3C34B4D1E /* BudgetTabView.swift */; };
+		B4200ABF23C93E3C6BAFF855 /* ProjectEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75789286FF4DA8FFFFB403A1 /* ProjectEditorSheet.swift */; };
+		C143345135BE63C20B1ABF2E /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8DAA8655B78147664EFF6A5 /* SampleData.swift */; };
+		C6994C473087AEB27C35594E /* ForYouTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D473592A3BB4492D8D35C6D6 /* ForYouTabView.swift */; };
+		D37F2AB6242696F7B9DE2050 /* FocusRunnerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 752219CF2416004FBAFBD414 /* FocusRunnerSheet.swift */; };
+		D6C4BA7503384E2885766538 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C0C7A36D0723997B5D6AA073 /* Assets.xcassets */; };
+		D762C22A21EEFE124D6A55D2 /* EloEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B0591B07FB618977D9A522 /* EloEngine.swift */; };
+		E5D19D9DBB22D61F6F39108B /* WouldYouIQStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BAE15259F54153DA3FE9EF1 /* WouldYouIQStore.swift */; };
+		ECA2DD0FCF660F14300F2271 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1A1E09783776C1383D297F /* Models.swift */; };
+		F7114729D79AE3A9DECF2663 /* InsightsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 020DDF003B9177C19A72EE02 /* InsightsEngine.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		313339576A50055D9696DFCD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89EAD199F12DA9207E19A6A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BDEED95D5918001FB9EBFF2A;
+			remoteInfo = WouldYouIQ;
+		};
+		97FC3FB36B0863FE580D1AFB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89EAD199F12DA9207E19A6A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BDEED95D5918001FB9EBFF2A;
+			remoteInfo = WouldYouIQ;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		020DDF003B9177C19A72EE02 /* InsightsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsEngine.swift; sourceTree = "<group>"; };
+		07E04E5F33D4742D59148C14 /* OnboardingFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
+		1114CCAFE9D65D54EEF4ACD1 /* SettingsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsTabView.swift; sourceTree = "<group>"; };
+		15304137EDD3D15045B7ABA7 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		28B845E247AF3C7CC4F1475F /* WouldYouIQTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouIQTests.swift; sourceTree = "<group>"; };
+		2BAE15259F54153DA3FE9EF1 /* WouldYouIQStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouIQStore.swift; sourceTree = "<group>"; };
+		3C1A1E09783776C1383D297F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3E4FDE5F4EC643A4B4C677CE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		48B0591B07FB618977D9A522 /* EloEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EloEngine.swift; sourceTree = "<group>"; };
+		49F872FB72D8154799B2F24E /* WouldYouIQApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouIQApp.swift; sourceTree = "<group>"; };
+		7355EE39431949C3C34B4D1E /* BudgetTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetTabView.swift; sourceTree = "<group>"; };
+		752219CF2416004FBAFBD414 /* FocusRunnerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusRunnerSheet.swift; sourceTree = "<group>"; };
+		75789286FF4DA8FFFFB403A1 /* ProjectEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectEditorSheet.swift; sourceTree = "<group>"; };
+		77F70C9A448E91983E8FF3B4 /* WouldYouArenaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouArenaView.swift; sourceTree = "<group>"; };
+		964BD790EDEC80E422FE364E /* ExpenseEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseEditorSheet.swift; sourceTree = "<group>"; };
+		A02A6055D963155F3A119748 /* WouldYouIQ.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WouldYouIQ.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A284626C2CEEC85BA98214B8 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		A4AE5F18025736D28A1F47D6 /* TaskEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEditorSheet.swift; sourceTree = "<group>"; };
+		A794458B69D68DEFBFFD7520 /* WouldYouIQUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouIQUITests.swift; sourceTree = "<group>"; };
+		AACFAFD34CB6ECAD756FBE1F /* WouldYouIQTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WouldYouIQTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0C7A36D0723997B5D6AA073 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D473592A3BB4492D8D35C6D6 /* ForYouTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForYouTabView.swift; sourceTree = "<group>"; };
+		D8DAA8655B78147664EFF6A5 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		D978A79C3114AA130560721D /* WouldYouIQUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WouldYouIQUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0FF6098311CF5A992716A80 /* TasksTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksTabView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1D910246D62B0CB6F7DBD9B0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A02A6055D963155F3A119748 /* WouldYouIQ.app */,
+				AACFAFD34CB6ECAD756FBE1F /* WouldYouIQTests.xctest */,
+				D978A79C3114AA130560721D /* WouldYouIQUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		236548EFD9988B87C4C7A886 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				48B0591B07FB618977D9A522 /* EloEngine.swift */,
+				020DDF003B9177C19A72EE02 /* InsightsEngine.swift */,
+				D8DAA8655B78147664EFF6A5 /* SampleData.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		24862FBC7C6F5F36A96ADB7C /* ForYou */ = {
+			isa = PBXGroup;
+			children = (
+				752219CF2416004FBAFBD414 /* FocusRunnerSheet.swift */,
+				D473592A3BB4492D8D35C6D6 /* ForYouTabView.swift */,
+			);
+			path = ForYou;
+			sourceTree = "<group>";
+		};
+		417C293E1F5BADD2E6BDDED4 /* Budget */ = {
+			isa = PBXGroup;
+			children = (
+				7355EE39431949C3C34B4D1E /* BudgetTabView.swift */,
+				964BD790EDEC80E422FE364E /* ExpenseEditorSheet.swift */,
+			);
+			path = Budget;
+			sourceTree = "<group>";
+		};
+		49B2B403EED0D868E0A7F78F /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				75789286FF4DA8FFFFB403A1 /* ProjectEditorSheet.swift */,
+				A4AE5F18025736D28A1F47D6 /* TaskEditorSheet.swift */,
+				E0FF6098311CF5A992716A80 /* TasksTabView.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		4CB70D8CC4B336AD7C22BE0A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				28B845E247AF3C7CC4F1475F /* WouldYouIQTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		549AC8622CE3B4809BB99278 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				A794458B69D68DEFBFFD7520 /* WouldYouIQUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		91F3081BB21C7F1870F77E8E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3C1A1E09783776C1383D297F /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A5CB68E25F4FB758E1F8E083 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				49F872FB72D8154799B2F24E /* WouldYouIQApp.swift */,
+				236548EFD9988B87C4C7A886 /* Domain */,
+				91F3081BB21C7F1870F77E8E /* Models */,
+				F381B5F4E48DD8E42EB210E7 /* Store */,
+				C24183636A6BB6B043450D8F /* Theme */,
+				B012E2AA8DBE9F5460ACEFEB /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		B012E2AA8DBE9F5460ACEFEB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				15304137EDD3D15045B7ABA7 /* MainTabView.swift */,
+				B73C822A510D9749A860AA83 /* Arena */,
+				417C293E1F5BADD2E6BDDED4 /* Budget */,
+				24862FBC7C6F5F36A96ADB7C /* ForYou */,
+				D5FD11F1B2EF533B589B2669 /* Onboarding */,
+				ED3555A0630FDFE1B3270807 /* Settings */,
+				49B2B403EED0D868E0A7F78F /* Tasks */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B73C822A510D9749A860AA83 /* Arena */ = {
+			isa = PBXGroup;
+			children = (
+				77F70C9A448E91983E8FF3B4 /* WouldYouArenaView.swift */,
+			);
+			path = Arena;
+			sourceTree = "<group>";
+		};
+		C24183636A6BB6B043450D8F /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				A284626C2CEEC85BA98214B8 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		D5FD11F1B2EF533B589B2669 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				07E04E5F33D4742D59148C14 /* OnboardingFlowView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		DA5EC631B16C61DB76EB340A = {
+			isa = PBXGroup;
+			children = (
+				C0C7A36D0723997B5D6AA073 /* Assets.xcassets */,
+				E58BC649486948DE17A6AD47 /* Resources */,
+				A5CB68E25F4FB758E1F8E083 /* Sources */,
+				4CB70D8CC4B336AD7C22BE0A /* Tests */,
+				549AC8622CE3B4809BB99278 /* UITests */,
+				1D910246D62B0CB6F7DBD9B0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E58BC649486948DE17A6AD47 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3E4FDE5F4EC643A4B4C677CE /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		ED3555A0630FDFE1B3270807 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1114CCAFE9D65D54EEF4ACD1 /* SettingsTabView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		F381B5F4E48DD8E42EB210E7 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				2BAE15259F54153DA3FE9EF1 /* WouldYouIQStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6A9D9899D2C547EE3C21376B /* WouldYouIQUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CB0E5C4A57D6D1B228A4BC4 /* Build configuration list for PBXNativeTarget "WouldYouIQUITests" */;
+			buildPhases = (
+				97D70FF964694EC1C1DDA62F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				73AFC8723EC47E9B3010756F /* PBXTargetDependency */,
+			);
+			name = WouldYouIQUITests;
+			packageProductDependencies = (
+			);
+			productName = WouldYouIQUITests;
+			productReference = D978A79C3114AA130560721D /* WouldYouIQUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		BDEED95D5918001FB9EBFF2A /* WouldYouIQ */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E399CE99339521610B3A02EF /* Build configuration list for PBXNativeTarget "WouldYouIQ" */;
+			buildPhases = (
+				28B272EA33FDDB8DA412DB49 /* Sources */,
+				C239143524022A341002F831 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WouldYouIQ;
+			packageProductDependencies = (
+			);
+			productName = WouldYouIQ;
+			productReference = A02A6055D963155F3A119748 /* WouldYouIQ.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E99C7933316BC8BE3C164F72 /* WouldYouIQTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C379B4ECCCEC6E56FA378CCB /* Build configuration list for PBXNativeTarget "WouldYouIQTests" */;
+			buildPhases = (
+				7ABB2084E1C7D9210B77E155 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE01ADB2AD0B7A8A99EAC7F9 /* PBXTargetDependency */,
+			);
+			name = WouldYouIQTests;
+			packageProductDependencies = (
+			);
+			productName = WouldYouIQTests;
+			productReference = AACFAFD34CB6ECAD756FBE1F /* WouldYouIQTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		89EAD199F12DA9207E19A6A2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6A9D9899D2C547EE3C21376B = {
+						DevelopmentTeam = U6SV8Z7K4S;
+						ProvisioningStyle = Automatic;
+						TestTargetID = BDEED95D5918001FB9EBFF2A;
+					};
+					BDEED95D5918001FB9EBFF2A = {
+						DevelopmentTeam = U6SV8Z7K4S;
+						ProvisioningStyle = Automatic;
+					};
+					E99C7933316BC8BE3C164F72 = {
+						DevelopmentTeam = U6SV8Z7K4S;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 037B543DE7F66A1BB84E34CA /* Build configuration list for PBXProject "WouldYouIQ" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DA5EC631B16C61DB76EB340A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1D910246D62B0CB6F7DBD9B0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BDEED95D5918001FB9EBFF2A /* WouldYouIQ */,
+				E99C7933316BC8BE3C164F72 /* WouldYouIQTests */,
+				6A9D9899D2C547EE3C21376B /* WouldYouIQUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C239143524022A341002F831 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6C4BA7503384E2885766538 /* Assets.xcassets in Resources */,
+				627B83324D2AC7D03881AFD4 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		28B272EA33FDDB8DA412DB49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2BD880B22663981D751CE68 /* AppTheme.swift in Sources */,
+				B33E53FB522280CBC9753DE2 /* BudgetTabView.swift in Sources */,
+				D762C22A21EEFE124D6A55D2 /* EloEngine.swift in Sources */,
+				07868FC373CDF78ABA1219E5 /* ExpenseEditorSheet.swift in Sources */,
+				D37F2AB6242696F7B9DE2050 /* FocusRunnerSheet.swift in Sources */,
+				C6994C473087AEB27C35594E /* ForYouTabView.swift in Sources */,
+				F7114729D79AE3A9DECF2663 /* InsightsEngine.swift in Sources */,
+				1530D0F837D359E6C79EB9A1 /* MainTabView.swift in Sources */,
+				ECA2DD0FCF660F14300F2271 /* Models.swift in Sources */,
+				54FD6A96089912A7CC04FDD6 /* OnboardingFlowView.swift in Sources */,
+				B4200ABF23C93E3C6BAFF855 /* ProjectEditorSheet.swift in Sources */,
+				C143345135BE63C20B1ABF2E /* SampleData.swift in Sources */,
+				2E4AE7253836F24809E11363 /* SettingsTabView.swift in Sources */,
+				08724884286C098375A6E0A6 /* TaskEditorSheet.swift in Sources */,
+				49356F85BF49D133E96ED762 /* TasksTabView.swift in Sources */,
+				2B71F8A1D94497A194A60481 /* WouldYouArenaView.swift in Sources */,
+				513C29CD04C459108AB9C7EF /* WouldYouIQApp.swift in Sources */,
+				E5D19D9DBB22D61F6F39108B /* WouldYouIQStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7ABB2084E1C7D9210B77E155 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B4256C27506C9B3C1675F6C /* WouldYouIQTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97D70FF964694EC1C1DDA62F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08F8897348E25398F7A453BA /* WouldYouIQUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		73AFC8723EC47E9B3010756F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BDEED95D5918001FB9EBFF2A /* WouldYouIQ */;
+			targetProxy = 97FC3FB36B0863FE580D1AFB /* PBXContainerItemProxy */;
+		};
+		BE01ADB2AD0B7A8A99EAC7F9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BDEED95D5918001FB9EBFF2A /* WouldYouIQ */;
+			targetProxy = 313339576A50055D9696DFCD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		19D99B040FD2EE0BC178BBD6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = U6SV8Z7K4S;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		56B5FA9D5580D950824371C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.milankinzy.wouldyouiq;
+				PRODUCT_NAME = WouldYouIQ;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5F633B0CE63B5F0FD7351441 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.milankinzy.wouldyouiq;
+				PRODUCT_NAME = WouldYouIQ;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		60F94967589D4E0E1E789EC0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.milankinzy.WouldYouIQTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WouldYouIQ.app/WouldYouIQ";
+			};
+			name = Release;
+		};
+		8EC8F70CA21336E12CB86422 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.milankinzy.WouldYouIQUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = WouldYouIQ;
+			};
+			name = Debug;
+		};
+		A5F491C9F972A1A9F7DF1EE6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.milankinzy.WouldYouIQTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WouldYouIQ.app/WouldYouIQ";
+			};
+			name = Debug;
+		};
+		BA5E23E1FF8C9CEEE1ACFCA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = U6SV8Z7K4S;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E23468C0579510FB2DE6E69E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.milankinzy.WouldYouIQUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = WouldYouIQ;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		037B543DE7F66A1BB84E34CA /* Build configuration list for PBXProject "WouldYouIQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA5E23E1FF8C9CEEE1ACFCA7 /* Debug */,
+				19D99B040FD2EE0BC178BBD6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9CB0E5C4A57D6D1B228A4BC4 /* Build configuration list for PBXNativeTarget "WouldYouIQUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8EC8F70CA21336E12CB86422 /* Debug */,
+				E23468C0579510FB2DE6E69E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C379B4ECCCEC6E56FA378CCB /* Build configuration list for PBXNativeTarget "WouldYouIQTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5F491C9F972A1A9F7DF1EE6 /* Debug */,
+				60F94967589D4E0E1E789EC0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E399CE99339521610B3A02EF /* Build configuration list for PBXNativeTarget "WouldYouIQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56B5FA9D5580D950824371C5 /* Debug */,
+				5F633B0CE63B5F0FD7351441 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 89EAD199F12DA9207E19A6A2 /* Project object */;
+}
