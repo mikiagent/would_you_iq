@@ -23,6 +23,8 @@ import {
   View,
   type GestureResponderEvent,
   type ListRenderItem,
+  type PressableStateCallbackType,
+  type ViewStyle,
 } from 'react-native';
 import {
   PanGestureHandler,
@@ -117,6 +119,17 @@ type OrderedSubtask = {
 type DropZoneNode = {
   measureInWindow: (callback: (x: number, y: number, width: number, height: number) => void) => void;
 };
+
+type WebPressableState = PressableStateCallbackType & {
+  hovered?: boolean;
+};
+
+type WebViewStyle = ViewStyle & {
+  touchAction?: 'none';
+};
+
+const WEB_DRAG_HANDLE_STYLE: WebViewStyle | undefined =
+  Platform.OS === 'web' ? { touchAction: 'none' } : undefined;
 
 type DropZoneRegistration = {
   node: DropZoneNode;
@@ -312,7 +325,7 @@ function DragHandle({
       onGestureEvent={handleGesture}
       onHandlerStateChange={handleGestureStateChange}
     >
-      <View style={styles.dragHandleInteraction}>
+      <View style={WEB_DRAG_HANDLE_STYLE}>
         <Pressable
           onPress={(event) => {
             event.stopPropagation();
@@ -601,7 +614,7 @@ function TaskCard({
                   delayLongPress={350}
                   accessibilityRole={hasChildren ? 'button' : 'checkbox'}
                   accessibilityState={hasChildren ? undefined : { checked: subtask.done }}
-                  style={({ pressed, hovered }) => [
+                  style={({ pressed, hovered }: WebPressableState) => [
                     styles.subtaskBodyButton,
                     { paddingLeft: 4 + depth * 18 },
                     hovered && styles.subtaskRowHover,
@@ -1601,7 +1614,6 @@ const styles = StyleSheet.create({
   projectProgressFill: { height: '100%', borderRadius: 2 },
   projectPercent: { width: 42, textAlign: 'right', fontFamily: Fonts.display, fontSize: 10 },
   gripButton: { width: 28, height: 34, alignItems: 'center', justifyContent: 'center', borderRadius: 9 },
-  dragHandleInteraction: { touchAction: 'none' },
   gripButtonSelected: { backgroundColor: 'rgba(167,139,250,0.14)' },
   grip: { fontFamily: Fonts.bodyBold, fontSize: 16, color: Colors.t4 },
   gripSelected: { color: Colors.violet },
